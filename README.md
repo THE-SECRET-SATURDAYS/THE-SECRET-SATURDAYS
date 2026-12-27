@@ -1,6 +1,6 @@
 # THE SECRET SATURDAYS
 <p align="center">
-<img src=(https://media.tenor.com/fn2sIYtF1-IAAAAM/the-secret-saturdays-secret-saturdays.gif)
+<img src="https://media.tenor.com/fn2sIYtF1-IAAAAM/the-secret-saturdays-secret-saturdays.gif"
 </p>
 
  Links Below!
