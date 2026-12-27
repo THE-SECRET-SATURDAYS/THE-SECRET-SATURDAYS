@@ -1,5 +1,5 @@
 # THE SECRET SATURDAYS
-!img[gif](https://media.tenor.com/fn2sIYtF1-IAAAAM/the-secret-saturdays-secret-saturdays.gif)
+![gif](https://media.tenor.com/fn2sIYtF1-IAAAAM/the-secret-saturdays-secret-saturdays.gif)
 
 
  Links Below!
