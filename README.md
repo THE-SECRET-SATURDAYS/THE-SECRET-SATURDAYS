@@ -7,6 +7,7 @@
  Links Below!
 </p>
 
-<p align="center">
-  < 𐂯 [Strawpage](https://thesecretsaturdays.straw.page) 𐂯 , 𐂯 [Guestbook](https://thesecretsaturdays.atabook.org/) 𐂯  />
-</p>
+
+### 𐂯 [Strawpage](https://thesecretsaturdays.straw.page) 𐂯 
+### 𐂯 [Guestbook](https://thesecretsaturdays.atabook.org/) 𐂯
+
