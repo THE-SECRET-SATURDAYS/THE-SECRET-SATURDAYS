@@ -6,8 +6,12 @@
  Links Below!
 
 <div align="center">
-𐂯 [Strawpage](https://thesecretsaturdays.straw.page/)  𐂯
+𐂯 [Strawpage](https://thesecretsaturdays.straw.page) 𐂯
 
+ </div>
+
+<div align="center">
+ 
 𐂯 [Ata](https://thesecretsaturdays.atabook.org/) 𐂯
 
 </div>
