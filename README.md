@@ -1,6 +1,6 @@
 # THE SECRET SATURDAYS
 <p align="center">
-![hippo](https://tenor.com/en-GB/view/the-secret-saturdays-secret-saturdays-calling-all-heros-logo-choose-your-player-gif-18073088)
+![hippo](https://media.tenor.com/fn2sIYtF1-IAAAAM/the-secret-saturdays-secret-saturdays.gif)
 </p>
 
  Links Below!
